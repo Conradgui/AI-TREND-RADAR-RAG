@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source_mode": "hosted",
-  "generated_at": "2026-11-30T08:32:28.755Z",
+  "generated_at": "2026-12-01T16:10:54.252Z",
   "files": [
     {
       "path": "manifest.json",
-      "sha256": "517b56915755c9032a0b47785151ecb82c1fdf1b3f002789606fcbc540f833b4",
-      "size": 16452,
+      "sha256": "5804edd9536b16cf695e2f85d67161b3c2419cdb43c902247937e85a569e8f99",
+      "size": 16545,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
     {
       "path": "feed.xml",
-      "sha256": "891385312910c8afd37679296e5defbc4811a7b61c64933f256e234d044add2f",
-      "size": 1517945,
+      "sha256": "98158954eca8e4dd77628a555ce4563e277cc8db4062d940a730ea3cfe894516",
+      "size": 1552450,
       "content_type": "application/xml",
       "retrieval_eligible": false
     },
     {
       "path": "digests/search-index.json",
-      "sha256": "6a3f9735f952f086e1c670ac6ba1cf72d7f12c8fffb9db9cc2b74f8827385d65",
-      "size": 24115549,
+      "sha256": "6d4405035dcc0e41491e95dc365162d960b819c357c7e41a007b57a1d07f4b60",
+      "size": 24278662,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
@@ -2690,9 +2690,23 @@
       "size": 67024,
       "content_type": "application/json",
       "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-01/ai-topic-radar.md",
+      "sha256": "40aa69d04c071f5b62dad0304460e118dea2940bdeeb6a9bb67565108f8c5cfd",
+      "size": 69950,
+      "content_type": "text/markdown",
+      "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-01/topic-pool.json",
+      "sha256": "9602bd81230afdc9302eda73d80a75436ea4aa8b5846241ee008a79b245bf63a",
+      "size": 95717,
+      "content_type": "application/json",
+      "retrieval_eligible": true
     }
   ],
   "tombstones": [],
-  "corpus_revision": "6f9e39f36507b8a4562564a30092c06dc09829cc26a0a602a518f8a1dc5bc6a6",
+  "corpus_revision": "5c899c4f6fe52a884e18a6b68d3ee6e226938128855e8dc2cafc2e025968ccb5",
   "complete": true
 }
