@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source_mode": "hosted",
-  "generated_at": "2026-12-02T21:39:12.074Z",
+  "generated_at": "2026-12-05T07:55:07.617Z",
   "files": [
     {
       "path": "manifest.json",
-      "sha256": "6536922556f4d74d04d803f67bbd5d8ccf74b1f38025d98bae1dbdd5c7b96031",
-      "size": 16638,
+      "sha256": "60dd9048cab8c0c024e28aa6bc456b5a5425650d1034c6f8f2d5f72e29fcac7d",
+      "size": 16824,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
     {
       "path": "feed.xml",
-      "sha256": "7d06fca03b3865458dab316064b37e6d677fce6ea9edf25b3eebb35b83a6fc74",
-      "size": 1591622,
+      "sha256": "561e436628700b6bf110a1ba7e0204dfb410769ba2f87a4d627dd7cb81cd8474",
+      "size": 1600376,
       "content_type": "application/xml",
       "retrieval_eligible": false
     },
     {
       "path": "digests/search-index.json",
-      "sha256": "11c492d190020566f7dafb8b8a353b0b6a00db62ed8c2925df283321237aa1c3",
-      "size": 24442621,
+      "sha256": "f2891cbfaecf73461bcfb4d9050a460c8a2eedc23e12263b51a8606462ecce56",
+      "size": 24725863,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
@@ -2718,9 +2718,37 @@
       "size": 96510,
       "content_type": "application/json",
       "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-04/ai-topic-radar.md",
+      "sha256": "6311c7a2dd968418030572c0737e95dea6e50ad55e22b1cbff5c993723402ccf",
+      "size": 55474,
+      "content_type": "text/markdown",
+      "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-04/topic-pool.json",
+      "sha256": "1a31f6e793fa528503042086ee027626f229af81a6feae2c29ea6887d64a477f",
+      "size": 81840,
+      "content_type": "application/json",
+      "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-05/ai-topic-radar.md",
+      "sha256": "64519d1342dbd882655147ec61d552bdb86da2004868eba0942bb9903543963f",
+      "size": 50623,
+      "content_type": "text/markdown",
+      "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-05/topic-pool.json",
+      "sha256": "d42aa0fa986e17f201ad6f592e51d46514298973033ddb225883e5b5dd7c5d31",
+      "size": 76032,
+      "content_type": "application/json",
+      "retrieval_eligible": true
     }
   ],
   "tombstones": [],
-  "corpus_revision": "5982a2ce79fe5532ca4ab6a1f369a58e24ffbc27ddc8e1540345a3404aa1e25a",
+  "corpus_revision": "4958e1e7552abcc7a6c55c8dcb5e474561a16303372530cb11518c3f2cd3feda",
   "complete": true
 }
