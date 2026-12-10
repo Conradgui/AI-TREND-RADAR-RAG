@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source_mode": "hosted",
-  "generated_at": "2026-12-09T11:32:56.969Z",
+  "generated_at": "2026-12-10T14:31:53.228Z",
   "files": [
     {
       "path": "manifest.json",
-      "sha256": "c4ad9396c09bca8a6f8ed5e79fa4b325e3417b4c867d26e9f1239968eb6099f0",
-      "size": 17196,
+      "sha256": "a2d64ff83040685e5d40f69c2547f76221f276caa68e321472d710edc88175d0",
+      "size": 17289,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
     {
       "path": "feed.xml",
-      "sha256": "cd8d2df9405720d20625b809ca110cc6f149d8c70aa9c9cad248248ef0fcf120",
-      "size": 1555616,
+      "sha256": "48f56a71ce62709df35f1c0283c7107214bdc5e8219e50aa5e40dbec15050d6e",
+      "size": 1580376,
       "content_type": "application/xml",
       "retrieval_eligible": false
     },
     {
       "path": "digests/search-index.json",
-      "sha256": "4a4cde4a57ee25a4246d5445a7cea1a716db84da811637eab4d1443e5373ca24",
-      "size": 25239070,
+      "sha256": "bb8daed1c29b3a76f621f2f422ec872d0a3676385f64b9d4c2b92fc743245a55",
+      "size": 25388994,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
@@ -2802,9 +2802,23 @@
       "size": 70250,
       "content_type": "application/json",
       "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-10/ai-topic-radar.md",
+      "sha256": "c4f9892df6790e2d27ea0b935e7e32e7100fc7857905c1e2cc05fe9797064a08",
+      "size": 56308,
+      "content_type": "text/markdown",
+      "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-10/topic-pool.json",
+      "sha256": "7cf297d425ec738baf36736b558b6c49f6b3025a47dba7bc05b83b98a9f54527",
+      "size": 83454,
+      "content_type": "application/json",
+      "retrieval_eligible": true
     }
   ],
   "tombstones": [],
-  "corpus_revision": "49dc6203f93c61a434e602a16c0e735808351d283f2ec4eddba39855f45173af",
+  "corpus_revision": "22018c628596a9129a80a6f831decb12adcb5e0aa15123b8cba70172ca006f1f",
   "complete": true
 }
