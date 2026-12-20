@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source_mode": "hosted",
-  "generated_at": "2026-12-19T05:20:33.991Z",
+  "generated_at": "2026-12-20T05:10:42.843Z",
   "files": [
     {
       "path": "manifest.json",
-      "sha256": "ea65607c755b0b5684b0c03f0416b6f56d468658b1bf16dec938110848c78b5e",
-      "size": 18033,
+      "sha256": "5331a2f958e54e95aee36cdc45aa79a583499a2b301c27f6bebd82984f09203a",
+      "size": 18126,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
     {
       "path": "feed.xml",
-      "sha256": "8064e18b05a4b6bd9436d5d1e18e05795e4fc479d693123f0ccc3112d250de7b",
-      "size": 1572566,
+      "sha256": "6a4c23d01f0bc8031b33c887ee39e74fa839ccbe14176d93dc807451fc6aa59a",
+      "size": 1567303,
       "content_type": "application/xml",
       "retrieval_eligible": false
     },
     {
       "path": "digests/search-index.json",
-      "sha256": "dd63223b6192173cb01f45ad0be058c347057d649fc002b1abdef198991ea59b",
-      "size": 26505057,
+      "sha256": "6648f4860b8c8890792752a64d20d54abfdda7ccc6ad5c6ba7b8a6ec1c9a676e",
+      "size": 26635505,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
@@ -2928,9 +2928,23 @@
       "size": 87050,
       "content_type": "application/json",
       "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-20/ai-topic-radar.md",
+      "sha256": "b90e3772069d3a1e438f14c591dbd855b796b39826a9d5864b029ea79cf68e65",
+      "size": 43472,
+      "content_type": "text/markdown",
+      "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-20/topic-pool.json",
+      "sha256": "068fbd50116e087d72d5e4dcd7340c71adc07fb11e27af9b1583efc13aec78c8",
+      "size": 71614,
+      "content_type": "application/json",
+      "retrieval_eligible": true
     }
   ],
   "tombstones": [],
-  "corpus_revision": "aa2810f5f0bf080e889da3a46539aca8d442373249cb2a45dfb5a4545d488fc1",
+  "corpus_revision": "f09a635bac9f50dbc79320836459e041cdc7f4d23c230c3ebc80ee693af7004e",
   "complete": true
 }
