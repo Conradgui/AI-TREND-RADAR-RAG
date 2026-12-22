@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source_mode": "hosted",
-  "generated_at": "2026-12-21T05:47:34.803Z",
+  "generated_at": "2026-12-22T06:47:55.316Z",
   "files": [
     {
       "path": "manifest.json",
-      "sha256": "16e75c4969674d0210cee473fac77a5bc6ec6fc991f232c4625f308af5acc76c",
-      "size": 18219,
+      "sha256": "95d3c1df840474ef7748d00de05ab7b1f6f1cc75db2e01c548ddd364b7018061",
+      "size": 18312,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
     {
       "path": "feed.xml",
-      "sha256": "008f5102b678a38b233c3ec9793606265e7cb0b5dbb5f77c120edaf74748ef3b",
-      "size": 1532772,
+      "sha256": "d017a7a0963672c059ba6aaed12921180a878d06cfa3a23cc1c551106f732729",
+      "size": 1546469,
       "content_type": "application/xml",
       "retrieval_eligible": false
     },
     {
       "path": "digests/search-index.json",
-      "sha256": "17f9b295f124144fe319f8244f1e6975b97cd5929f7c78dd76dfc3083e454b1b",
-      "size": 26760743,
+      "sha256": "7226924d651e6dc6b0aa6cd43dfc94c42b995a4feadf828d0c451dc08cef9a06",
+      "size": 26910063,
       "content_type": "application/json",
       "retrieval_eligible": false
     },
@@ -2956,9 +2956,23 @@
       "size": 67658,
       "content_type": "application/json",
       "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-22/ai-topic-radar.md",
+      "sha256": "315f799d642bb1e6836ba84eaeb1be6dfbadd3c86cd3847a8f0c86ceda4880ea",
+      "size": 49789,
+      "content_type": "text/markdown",
+      "retrieval_eligible": true
+    },
+    {
+      "path": "digests/2026-12-22/topic-pool.json",
+      "sha256": "0974203dde4b967487e0ce541d1f5c1d4b80635e53438a6a47b86734466edc30",
+      "size": 82049,
+      "content_type": "application/json",
+      "retrieval_eligible": true
     }
   ],
   "tombstones": [],
-  "corpus_revision": "6cf398aa238793ba27a573b66e1e84438b3d34a927520b62f68ab11226cee49b",
+  "corpus_revision": "1cf9d7a66ba797a2860b008bbd79fe6c831bbb98eeca4ab827f5c677223632a7",
   "complete": true
 }
