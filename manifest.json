@@ -1,6 +1,12 @@
 {
-  "generated": "2027-01-01T07:02:08.598Z",
+  "generated": "2027-01-02T06:32:49.182Z",
   "dates": [
+    {
+      "date": "2027-01-02",
+      "reports": [
+        "ai-topic-radar"
+      ]
+    },
     {
       "date": "2027-01-01",
       "reports": [
